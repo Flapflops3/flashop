@@ -36,3 +36,5 @@ A form submission passes through a route handler, validation and ORM persistence
 Set `SHOP_DATABASE_URL` to change databases. Set `SHOP_SECRET_KEY` to retain a stable session key across restarts; otherwise a temporary key is generated on each launch. Run tests with `python -m unittest discover -s tests -v`.
 
 Orders, payments and full user administration are unfinished. This is a local learning project based on [sunhuachuang/flask-online-store](https://github.com/sunhuachuang/flask-online-store), with its [MIT license](LICENSE) retained.
+
+<p align="right"><a href="https://github.com/Flapflops3"><img src="./.github/flapflops-signature.png" width="128" alt="Flapflops"></a></p>

@@ -38,3 +38,5 @@ python shop/run.py
 `SHOP_DATABASE_URL` 可以替换数据库地址。设置 `SHOP_SECRET_KEY` 可让会话密钥在重启间保持一致；未设置时每次启动生成临时密钥。测试命令是 `python -m unittest discover -s tests -v`。
 
 订单、支付和完整用户管理仍未实现。目前定位为本地学习项目。项目基于 [sunhuachuang/flask-online-store](https://github.com/sunhuachuang/flask-online-store)，保留 [MIT 许可证](LICENSE)。
+
+<p align="right"><a href="https://github.com/Flapflops3"><img src="./.github/flapflops-signature.png" width="128" alt="Flapflops"></a></p>
