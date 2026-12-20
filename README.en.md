@@ -1,6 +1,6 @@
-# FlaShop
+<p align="center"><a href="README.zh-CN.md">简体中文</a>　·　<a href="README.ja.md">日本語</a>　·　<a href="README.md">English</a></p>
 
-[Chinese edition](README.zh-CN.md)
+# FlaShop
 
 FlaShop connects forms, routes, sessions and a database through a small catalog workflow: add categories and products in an admin interface, then retrieve products through an API. It is a local Flask learning project. Administrators use server-rendered pages, account flows expose JSON endpoints, and SQLite is the default database.
 

@@ -1,6 +1,6 @@
-# FlaShop
+<p align="center"><strong>简体中文</strong>　·　<a href="README.ja.md">日本語</a>　·　<a href="README.md">English</a></p>
 
-[English](README.en.md)
+# FlaShop
 
 从后台添加分类和商品，到通过接口读取商品列表，FlaShop 用一个小商城串起表单、路由、会话和数据库。项目面向 Flask 学习与本地演示：管理员操作模板页面，用户注册和登录使用 JSON 接口，数据默认存入 SQLite。
 

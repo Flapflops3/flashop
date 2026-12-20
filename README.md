@@ -1,3 +1,5 @@
+<p align="center"><a href="README.zh-CN.md">简体中文</a>　·　<a href="README.ja.md">日本語</a>　·　<strong>English</strong> <a href="README.en.md">(extended notes)</a></p>
+
 ![FlaShop · A shopping bag holding a receipt](.github/cover.png)
 
 **FlaShop** follows one product from an admin form to a JSON response. Create a category, add an item and inspect what Flask reads back from SQLite
